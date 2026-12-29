@@ -5,9 +5,11 @@ import App from './App.jsx'
 import './index.css'
 
 createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
-    <BrowserRouter basename="/webxplore_technologies/">
-      <App />
-    </BrowserRouter>
-  </React.StrictMode>,
+  <>
+    <React.StrictMode>
+      <BrowserRouter basename="/webxplore_technologies/">
+        <App />
+      </BrowserRouter>
+    </React.StrictMode>
+  </>,
 )
